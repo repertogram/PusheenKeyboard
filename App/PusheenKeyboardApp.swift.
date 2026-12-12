@@ -1,0 +1,18 @@
+import SwiftUI
+
+@main
+struct PusheenKeyboardApp: App {
+    var body: some Scene {
+        WindowGroup {
+            VStack(spacing: 16) {
+                Text("🐱 Pusheen Keyboard").font(.largeTitle).bold()
+                Text("Милая клавиатура с котиками для iPhone 🎀")
+                Text("Чтобы включить клавиатуру: Настройки → Основные → Клавиатура → Клавиатуры → Новые клавиатуры.")
+                    .multilineTextAlignment(.center)
+                    .padding()
+            }
+            .padding()
+            .background(Color(red: 1, green: 0.91, blue: 0.95))
+        }
+    }
+}
