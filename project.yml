@@ -1,0 +1,25 @@
+name: PusheenKeyboard
+options:
+  bundleIdPrefix: com.example
+targets:
+  PusheenKeyboard:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: App
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.PusheenKeyboard
+      INFOPLIST_KEY_UILaunchScreen_Generation: YES
+      SWIFT_VERSION: 5.0
+  PusheenKeyboardExtension:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: PusheenKeyboard/KeyboardExtension
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.PusheenKeyboard.KeyboardExtension
+      INFOPLIST_FILE: PusheenKeyboard/KeyboardExtension/Info.plist
+      SWIFT_VERSION: 5.0
+      APPLICATION_EXTENSION_API_ONLY: YES
